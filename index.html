@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>掌大AI编写用例协助处理工具</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro SC", "SF Pro Text", "Helvetica Neue", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 60px 40px;
+            text-align: center;
+        }
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+        .subtitle {
+            font-size: 1.3em;
+            opacity: 0.95;
+            font-weight: 300;
+        }
+        .content {
+            padding: 50px 40px;
+        }
+        .feature {
+            margin: 30px 0;
+            padding: 25px;
+            background: #f8f9fa;
+            border-radius: 15px;
+            border-left: 4px solid #667eea;
+        }
+        .feature h2 {
+            color: #667eea;
+            margin-bottom: 15px;
+            font-size: 1.5em;
+        }
+        .feature ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        .feature li {
+            padding: 8px 0;
+            padding-left: 25px;
+            position: relative;
+        }
+        .feature li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #667eea;
+            font-weight: bold;
+        }
+        .download {
+            text-align: center;
+            padding: 40px 0;
+        }
+        .btn {
+            display: inline-block;
+            padding: 15px 40px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            font-size: 1.2em;
+            font-weight: 600;
+            transition: transform 0.3s, box-shadow 0.3s;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+        }
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+        }
+        footer {
+            background: #f8f9fa;
+            padding: 30px 40px;
+            text-align: center;
+            color: #666;
+        }
+        footer a {
+            color: #667eea;
+            text-decoration: none;
+            margin: 0 15px;
+        }
+        footer a:hover {
+            text-decoration: underline;
+        }
+        .requirements {
+            background: #e8f4f8;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 30px 0;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>掌大AI编写用例协助处理工具</h1>
+            <p class="subtitle">专业的测试用例处理工具 - macOS平台</p>
+        </header>
+        
+        <div class="content">
+            <div class="feature">
+                <h2>🎯 主要功能</h2>
+                <ul>
+                    <li><strong>WebP图片生成</strong> - 从需求文档自动提取图片并生成WebP长图</li>
+                    <li><strong>文件合并</strong> - 将多个Markdown测试用例文件合并为统一文档</li>
+                    <li><strong>格式转换</strong> - 支持XMind、Markdown、TXT转CSV格式</li>
+                    <li><strong>AI提示词管理</strong> - 自定义和管理测试用例生成提示词</li>
+                </ul>
+            </div>
+
+            <div class="feature">
+                <h2>✨ 产品特点</h2>
+                <ul>
+                    <li>简洁直观的用户界面</li>
+                    <li>支持批量处理</li>
+                    <li>自动化工作流程</li>
+                    <li>原生macOS应用</li>
+                    <li>支持Apple Silicon和Intel Mac</li>
+                    <li>本地处理，隐私安全</li>
+                </ul>
+            </div>
+
+            <div class="feature">
+                <h2>👥 适用人群</h2>
+                <ul>
+                    <li>软件测试工程师</li>
+                    <li>QA团队</li>
+                    <li>产品经理</li>
+                    <li>项目管理人员</li>
+                </ul>
+            </div>
+
+            <div class="requirements">
+                <h3>系统要求</h3>
+                <p><strong>macOS 13.0</strong> 或更高版本</p>
+            </div>
+
+            <div class="download">
+                <a href="https://apps.apple.com/cn/app" class="btn">从 Mac App Store 下载</a>
+            </div>
+        </div>
+
+        <footer>
+            <p>&copy; 2025 陈文坤. All rights reserved.</p>
+            <div style="margin-top: 15px;">
+                <a href="privacy.html">隐私政策</a>
+                <a href="support.html">技术支持</a>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
+
